@@ -23,7 +23,7 @@ class MainActivity : Activity() {
     private val speechRequestCode = 1001
 
     // Replace with your deployed backend URL (or laptop IP on the same Wi-Fi)
-    private val host = "10" + "." + "51" + "." + "37" + "." + "4"
+    private val host = "10" + "." + "17" + "." + "248" + "." + "228"
     private val port = "8000"
     private val route = "/command"
     private val backendUrl = "http://" + host + ":" + port + route
