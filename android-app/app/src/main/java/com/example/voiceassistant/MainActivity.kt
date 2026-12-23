@@ -23,7 +23,7 @@ class MainActivity : Activity() {
     private val speechRequestCode = 1001
 
     // Replace with your deployed backend URL (or laptop IP on the same Wi-Fi)
-    private val backendUrl = "http://10.0.2"
+    private val backendUrl = "http://10.51.37.4"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
